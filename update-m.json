@@ -1,1 +1,1 @@
-{"version":"5.59","versionCode":280,"url":"https://cdn.jsdelivr.net/gh/HMH-LV/lv-m8@main/libretv-559.apk","note":"新增掉速看门狗:每20秒结算实际播放进度,掉队超12%连续两次即自动换路;倍速下同样生效"}
+{"version":"5.59","versionCode":280,"url":"https://gh-proxy.com/https://raw.githubusercontent.com/HMH-LV/m8/main/libretv-m.apk","note":"掉速看门狗:每20秒按倍速结算播放进度,掉队超12%连续两次自动换路;下载通道改用国内可用加速"}
